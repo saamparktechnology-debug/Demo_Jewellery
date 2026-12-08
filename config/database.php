@@ -629,10 +629,10 @@ $create_users = "CREATE TABLE IF NOT EXISTS users (
 )";
 mysqli_query($conn, $create_users);
 
-$chk_admin = mysqli_query($conn, "SELECT id FROM users WHERE email='saamparktechnologyresearch@gmail.com'");
+$chk_admin = mysqli_query($conn, "SELECT id FROM users WHERE email='saampark.official@gmail.com'");
 if (!$chk_admin || mysqli_num_rows($chk_admin) == 0) {
     $default_hash = password_hash('123456', PASSWORD_DEFAULT);
-    mysqli_query($conn, "INSERT INTO users (name, mobile, email, password, role) VALUES ('SAAMPARK JEWELLERY', '9635985848', 'saamparktechnologyresearch@gmail.com', '$default_hash', 'admin')");
+    mysqli_query($conn, "INSERT INTO users (name, mobile, email, password) VALUES ('SAAMPARK JEWELLERY', '9635985848', 'saampark.official@gmail.com', '$default_hash')");
 }
 
 // Ensure activity logger exists and sync initial stock logs
