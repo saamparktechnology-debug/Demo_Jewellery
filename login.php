@@ -42,9 +42,9 @@ if (($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['demo_login'])) || iss
 if (isset($_GET['fix'])) {
     $pass_hash = password_hash('123456', PASSWORD_DEFAULT);
     mysqli_query($conn, "UPDATE users SET password='$pass_hash'");
-    $chk_adm = mysqli_query($conn, "SELECT id FROM users WHERE email='saamparktechnologyresearch@gmail.com'");
+    $chk_adm = mysqli_query($conn, "SELECT id FROM users WHERE email='saampark.official@gmail.com'");
     if (!$chk_adm || mysqli_num_rows($chk_adm) == 0) {
-        mysqli_query($conn, "INSERT INTO users (name, mobile, email, password) VALUES ('SAAMPARK JEWELLERY', '9635985848', 'saamparktechnologyresearch@gmail.com', '$pass_hash')");
+        mysqli_query($conn, "INSERT INTO users (name, mobile, email, password) VALUES ('SAAMPARK JEWELLERY', '9635985848', 'saampark.official@gmail.com', '$pass_hash')");
     }
     $chk_supriya = mysqli_query($conn, "SELECT id FROM users WHERE email='hiisupriya@gmail.com'");
     if (!$chk_supriya || mysqli_num_rows($chk_supriya) == 0) {
@@ -792,7 +792,7 @@ window.addEventListener('load', function() {
                     <label class="input-label">Email Address</label>
                     <div class="input-wrap">
                         <i class="fas fa-envelope input-icon"></i>
-                        <input type="email" name="email" required placeholder="saamparktechnologyresearch@gmail.com" class="jewel-field" style="padding-left:38px !important;">
+                        <input type="email" name="email" required placeholder="saampark.official@gmail.com" class="jewel-field" style="padding-left:38px !important;">
                     </div>
                 </div>
 
