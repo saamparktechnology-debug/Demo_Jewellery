@@ -1659,9 +1659,6 @@ window.addEventListener('load', function() {
         <a href="transfer.php">
             <i class="fas fa-exchange-alt"></i> TRANSFER
         </a>
-        <a href="sanchari_dashboard.php">
-            <i class="fas fa-piggy-bank"></i> SANCHAY SCHEME
-        </a>
 
         <div class="sidebar-divider"></div>
         <div class="sidebar-section-label">Analytics</div>

@@ -213,7 +213,6 @@ h1, h2, h3, .gold-font { font-family: 'Poppins', sans-serif; font-weight: 700; }
         <a href="customers.php"><i class="fas fa-users"></i> CUSTOMERS</a>
         <a href="transfer.php"><i class="fas fa-exchange-alt"></i> TRANSFER</a>
         <a href="product_summary.php"><i class="fas fa-clipboard-list"></i> PRODUCT SUMMARY</a>
-        <a href="sanchari_dashboard.php"><i class="fas fa-piggy-bank"></i> SANCHAY SCHEME</a>
 
         <div class="sidebar-divider"></div>
         <div class="sidebar-section-label">Analytics</div>

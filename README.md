@@ -2,7 +2,7 @@
 
 **Developed & Licensed by Saampark Technology Research Private Limited**
 
-Comprehensive Retail & Wholesale Jewellery Management Software with Point of Sale (POS), GST Invoicing, Live Metal Rates, Swarna Sanchay Gold Savings Scheme, Due Tracking, Stock Audit, and WhatsApp Automation.
+Comprehensive Retail & Wholesale Jewellery Management Software with Point of Sale (POS), GST Invoicing, Live Metal Rates, Due Tracking, Stock Audit, and WhatsApp Automation.
 
 ## Live Demo
 - **Demo URL:** [https://demo.saamparktechnology.com/jewellery](https://demo.saamparktechnology.com/jewellery)
@@ -11,7 +11,6 @@ Comprehensive Retail & Wholesale Jewellery Management Software with Point of Sal
 ## Key Features
 - **GST & Non-GST Billing:** Full POS invoicing with HSN codes (`7113`, `7108`, `7106`, `9988`), BIS Hallmarking (6-digit HUID), and PDF invoice generation.
 - **Live Stock & Inventory:** Real-time gold, silver, diamond, and ornament stock tracking with product activity logs.
-- **Swarna Sanchay Scheme:** Gold savings scheme registration, installment payments, passbook, redemptions, and reports.
 - **Customer & Due Management:** Customer directory, due list, order statements, and Excel/PDF exports.
 - **Accounts & Reports:** Income/expense ledger, purchase history, and business analytics.
 - **WhatsApp Automation:** Automated payment reminders and customer notifications.

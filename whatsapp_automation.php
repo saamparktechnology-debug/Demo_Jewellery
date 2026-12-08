@@ -754,9 +754,6 @@ $logo_paths = ['assets/images/saampark-logo.png','assets/images/saampark-logo.pn
         <a href="product_summary.php">
             <i class="fas fa-clipboard-list"></i> PRODUCT SUMMARY
         </a>
-        <a href="sanchari_dashboard.php">
-            <i class="fas fa-piggy-bank"></i> SANCHAY SCHEME
-        </a>
 
         <div class="sidebar-divider"></div>
         <div class="sidebar-section-label">Analytics</div>

@@ -185,7 +185,6 @@ table.invoice-table td.money { font-weight: 600; }
         <a href="customers.php"><i class="fas fa-users"></i> CUSTOMERS</a>
         <a href="transfer.php"><i class="fas fa-exchange-alt"></i> TRANSFER</a>
         <a href="product_summary.php"><i class="fas fa-clipboard-list"></i> PRODUCT SUMMARY</a>
-        <a href="sanchari_dashboard.php"><i class="fas fa-piggy-bank"></i> SANCHAY SCHEME</a>
         <div class="sidebar-divider"></div>
         <div class="sidebar-section-label">Analytics</div>
         <a href="reports.php"><i class="fas fa-chart-bar"></i> REPORTS</a>
